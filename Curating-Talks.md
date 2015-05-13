@@ -18,4 +18,4 @@
 ##Our talk guidelines
 * Talks should be 5-20 minutes long NOT LONGER!
 * Technical talks are preferred but the occasional non-technical but related talk is fine.
-* Presenters should have slides. You don't need to confirm this - but if asked - Yes, the should have slides.
+* Presenters should have slides. You don't need to confirm this - but if asked - Yes, he/she should have slides.
