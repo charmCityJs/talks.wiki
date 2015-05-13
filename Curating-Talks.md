@@ -3,6 +3,7 @@
 1. Once you've selected speakers (before contacting them) you should mention, with links - which talks you're thinking of including. 
 1. If you'd like to invite someone who is from out of town - be sure to let the other organizers know so that we can check how much money we have to help with transportation costs.
 1. You will also be responsible for either being the MC or asking one of the other organizers to be the MC. This includes reviewing/updating the slides. 
+1. FINALLY - you should select the curator for the following month. Curators should be organizers but if the opportunity comes up we can consider having a "guest" curator. 
 
 ##Timeline
 * Try to select the speakers 3 weeks in advance if not more. 
