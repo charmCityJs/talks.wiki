@@ -3,6 +3,7 @@
 1. Once you've selected speakers (before contacting them) you should mention, with links - which talks you're thinking of including. 
 1. If you'd like to invite someone who is from out of town - be sure to let the other organizers know so that we can check how much money we have to help with transportation costs.
 1. You will also be responsible for either being the MC or asking one of the other organizers to be the MC. This includes reviewing/updating the slides. 
+1. The MC is responsible for introducing the speakers with a 1-2 sentence hype-up intro. Ask the speakers ahead of time how they'd like to be introduced. For example, "Next we have a super-successful engineer who has built some things you've probably used, like jQuery, Mozilla Firefox, and Mac OS X. He's going to talk about teamwork: let's welcome LeBron James!"
 1. FINALLY - you should select the curator for the following month. Curators should be organizers but if the opportunity comes up we can consider having a "guest" curator. 
 
 ##Timeline
