@@ -5,7 +5,9 @@
 1. If you'd like to invite someone who is from out of town - be sure to let the other organizers know before you contact them in case someone has already contacted that person, and so that we can check how much money we have to help with transportation costs, etc.
 1. Send an email to the speakers a week before the event giving them more details to make them know they're taken care of, something along the lines of [this sample email](https://github.com/charmCityJs/talks/wiki/Sample-Email-to-Speakers) (make sure they know how much people love hanging out with speakers at the after-event!)
 1. You will also be responsible for either being the MC or asking one of the other organizers to be the MC. This includes reviewing/updating the [slides](https://github.com/charmCityJs/charmCityJSSlides.js). 
+1. Meet with the speakers prior to the meetup event to help with A/V checks and to review expectations and guidelines for their talks (incl. time constraints)
 1. The MC is responsible for introducing the speakers with a 1-2 sentence hype-up intro. Ask the speakers ahead of time how they'd like to be introduced. For example, "Next we have a super-successful engineer who has built some things you've probably used, like jQuery, Mozilla Firefox, and Mac OS X. He's going to talk about teamwork: let's welcome LeBron James!"
+1. During the meetup, for individual talks, please give the speakers silent five and two minute warnings (holding up fingers from the back of the room is fine)
 1. FINALLY - you should select the curator for the following month. Curators should be organizers but if the opportunity comes up we can consider having a "guest" curator. 
 
 ##Timeline
